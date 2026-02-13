@@ -1,0 +1,123 @@
+<html>
+<head>
+<style>
+.form-group {
+	margin:10px;
+}
+</style>
+</head>
+<body>
+<form>
+<!--text inputs-->
+<div>
+<label for="text">Text Input:</label>
+<input type="text" id="text1" name="text1" placeholder="Enter text">
+</div>
+<!--password input-->
+<div>
+<label for="text2">Password:</label>
+<input type="password" id="text2" name="text2" placeholder="Enter pass" />
+</div>
+<!--Email input (type="url", type="search, type="tel")-->
+<div>
+<label for="email">Email:</label>
+<input type="email" id="email1" name="email1" placeholder="Enter email" />
+</div>
+<div class="form-group">
+<label for="number1">Number:</label>
+<input type="number1" id="number1" value=0 name="number1" min="0" max="100" step="1"/>
+</div>
+<!--Range input -->
+<div class="form group">
+<label for="range1">Range:</label>
+<input type="range" id="range1" oninput-"alval();" name="range1" value=0 min="0" max="100" step="5"/>
+<span id="rangeValue">0</span>
+</div>
+<script>
+	//let rangeInput=document.getElementById('range1');
+	function alval(el) {
+		let rangeInput=document.getElementById('range1');
+		let rangeOutput=document.getElementById('rangeValue');
+		rangeOutput.innerHTML=rangeInput.value;
+	}
+</script>
+<!--Date and Time -->
+<div class="form-group">
+<label for="mdate">Date:</label>
+<input type="date" id="mdate" name="mdate" />
+</div>
+<div class="form-group">
+<label for="mtime">Time:</label>
+<input type="time" id="mtime" value="mtime" />
+</div>
+<div class="form=group">
+<label for="mdatetime">Datetime:</label>
+<input type="datetime" id="mdatetime" name="mdatetme" />
+<!--choice inputs-->
+<div class="form-group">
+<label for="mcolor">Color:</label>
+<input type="color" id="mcolor" name="mcolor" value="#000000" />
+</div>
+<div class="form-group">
+<label for="mfile">File upload </label>
+<input type="file" id="mfile" name="mfile" />
+</div>
+<!--Select-->
+<div class="form-group">
+<label for="mselect">Select One:</label>
+<select id="mselect" name="mselect">
+	<option value="">Choose an option </option>
+	<option value="1">Option 1</option>
+	<option value="2">Option 2</option>
+</select>
+</div>
+<!--multi select-->
+<div class="form-group">
+<label for="multiselect">Select multi:</label>
+<select id="multiselect" name="multiselect" multiselect size="3">
+	<option value="">Choose an option </option>
+	<option value="1">Option 1</option>
+	<option value="2">Option 2</option>
+	<option value="3">Option 3</option>
+	<option value="4">Option 4</option>
+</select>
+</div>
+<!-- Radio -->
+<fieldset>
+	<legend>Radio buttons:</legend>
+	<label>
+		<input type="radio" name="mradio" value="option1"> Option 1
+	</label><br>
+	<label> <input type="radio" name="mradio" value="option2"> Option 2
+	</label>
+</fieldset>
+<!--checkbox-->
+<fieldset>
+	<legend>Checkbox:</legend>
+	<label>
+		<input type="checkbox" name="mradio" value="option1"> Option 1
+	</label><br>
+	<label> <input type="checkbox" name="mradio" value="option2"> Option 2
+	</label>
+</fieldset>
+<!--Text area-->
+<div class="form-group">
+	<label for="mtext">TextArea:</label>
+	<textarea id="mtext" name="mtext" rows="4" placeholder="Enter Text">
+	</textarea>
+</div>
+<!--buttons-->
+<div class="button-group">
+	<input type="submit" value="Submit" />
+	<input type="reset" value="Clear" />
+	<button type="button" id="Button1" onclick="call();">My Button1</button>
+	<script>
+		function call() {
+			alert("Called by button 1: "+el.innerHTML);
+		}
+	</script>
+	<button type="button" id="Button2">My Button2</button>
+</div>
+</form>
+</body>
+</html>
